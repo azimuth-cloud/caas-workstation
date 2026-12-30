@@ -3,10 +3,12 @@
 collections:
   - name: https://github.com/azimuth-cloud/ansible-collection-terraform
     type: git
-    version: 0.5.0
-  - name: openstack.cloud
+    version: 0.8.2
+  - name: https://opendev.org/openstack/ansible-collections-openstack.git
+    type: git
     version: 1.8.0
-  - name: ansible.posix # for mount module
+  - name: https://github.com/ansible-collections/ansible.posix.git # for mount module
+    type: git
 
 roles:
   - src: https://github.com/stackhpc/ansible-role-os-manila-mount.git
